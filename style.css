@@ -1,0 +1,111 @@
+/* --- BASIC RESET --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* --- PAGE BACKGROUND --- */
+body {
+    background: #e8f5e9; /* very light green */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* --- CONTAINER --- */
+.container {
+    width: 100%;
+    max-width: 400px;
+}
+
+/* --- FORM BOX --- */
+.form-box {
+    background: white;
+    padding: 30px 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-top: 5px solid #2e7d32; /* dark survey-green */
+}
+
+/* --- TITLE --- */
+#form-title {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2e7d32;
+    font-size: 24px;
+}
+
+/* --- FORM INPUTS --- */
+form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #c8e6c9;
+    border-radius: 6px;
+    background: #f9fff9;
+    transition: border 0.2s ease;
+}
+
+form input:focus {
+    border: 1px solid #2e7d32;
+    outline: none;
+}
+
+/* --- BUTTONS --- */
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #2e7d32;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.btn:hover {
+    background: #1b5e20;
+}
+
+/* --- TOGGLE TEXT --- */
+.toggle-text {
+    text-align: center;
+    margin-top: 15px;
+    color: #555;
+}
+
+.toggle-btn {
+    color: #2e7d32;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.toggle-btn:hover {
+    text-decoration: underline;
+}
+
+
+
+
+
+#start{
+    width: 100px;
+    height: 50px;
+    background: #2e7d32;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    font-size: 15px;
+}
+
+#start a{
+    text-decoration: none;
+    color: white;
+}
+#start:hover{
+    background: rgb(69, 145, 73);
+}
